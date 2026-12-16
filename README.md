@@ -114,7 +114,7 @@ A real-time social platform focused on high-fidelity interactions and cinematic 
 
 ### 📬 Connect with Me
 
-I am currently seeking **Summer 2026 Internship** opportunities focusing on **agentic workflows**, **systems automation**, and **AI engineering**.
+I’m interested in internships and co-ops in applied AI, systems automation, and software engineering.
 
 * [LinkedIn](https://www.linkedin.com/in/raj-dangi/)
 * [Portfolio](https://philosrach.com/)
